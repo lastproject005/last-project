@@ -1,0 +1,1 @@
+@include('errors._halaman', ['kode' => '419', 'judul' => 'Sesi Berakhir', 'pesan' => 'Halaman terlalu lama dibuka. Kembali, muat ulang halaman, lalu kirim kembali. Draf yang sudah disimpan tetap aman.'])
